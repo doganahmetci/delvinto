@@ -3,5 +3,4 @@
 .venv/
 venv/
 *.code-workspace
-_zensical.toml
-_mkdocs
+.prettierignore

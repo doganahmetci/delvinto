@@ -1,3 +1,9 @@
-.gnu-colored {
-  color: #a42e2b;
+/* Change font size for multi-line code blocks */
+.md-typeset pre > code {
+  font-size: 1.1em; /* Default in Material/Zensical is typically 0.85em */
+}
+
+/* Optional: Change font size for inline `code` too */
+.md-typeset code {
+  font-size: 1.1em;
 }

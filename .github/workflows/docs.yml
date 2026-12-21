@@ -1,4 +1,4 @@
-name: Documentation
+name: delvinto
 on:
   push:
     branches:

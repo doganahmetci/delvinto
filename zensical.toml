@@ -1,5 +1,5 @@
 [project]
-site_url = "http://www.doganahmetci.com.tr"
+site_url = "https://doganahmetci.com.tr"
 site_name = "çin fağfuru"
 site_description = "A website dedicated to demistfying random things."
 site_author = "Doğan AHMETCİ"
@@ -10,8 +10,11 @@ repo_url = "https://github.com/doganahmetci/delvinto"
 repo_name = "doganahmetci/delvinto"
 # edit_uri = "edit/main/docs/"
 
+docs_dir = "docs"
+site_dir = "site"
+
 nav = [
-  { "home" = "index.md" },
+  { "delv'into" = "index.md" },
   { "programming" = [
     { "languages" = [
       { "python" = [
@@ -45,7 +48,7 @@ nav = [
   { "bio" = "bio/index.md" },
 ]
 
-extra_css = ["assets/stylesheets/extra.css"]
+extra_css = ["assets/stylesheets/extra.css", "assets/stylesheets/landing.css", "assets/stylesheets/admonitions.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
@@ -63,7 +66,7 @@ features = [
   "content.footnote.tooltips",
   "content.tabs.link",
   "content.tooltips",
-  # "header.autohide",
+  "header.autohide",
   "navigation.expand",
   "navigation.footer",
   "navigation.indexes",
@@ -89,7 +92,7 @@ repo = "fontawesome/brands/github"
 
 [project.theme.font]
 text = "Noto Sans"
-code = "Jetbrains Mono"
+code = "Red Hat Mono"
 
 #[[project.theme.palette]]
 #media = "(prefers-color-scheme)"
@@ -153,8 +156,8 @@ enabled = true
 
 [project.plugins.blog]
 enabled = true
-#blog_dir = "blog"
-post_dir = "blog/posts"
+blog_dir = "blog"
+post_dir = "{blog}/posts"
 post_url_format = "{date}/{file}"
 post_readtime = true
 post_excerpt_separator = "<!-- more -->"
@@ -195,7 +198,7 @@ pymdownx.keys = {}
 pymdownx.magiclink = {}
 pymdownx.mark = {}
 pymdownx.smartsymbols = {}
-# pymdownx.snippets.base_path = "includes"
+pymdownx.snippets.base_path = "."
 pymdownx.superfences.custom_fences = [
   { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
 ]

@@ -1,0 +1,83 @@
+/* Full-viewport-width breakout */
+.full-width-banner {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+
+  /* Visual styling using Zensical theme variables */
+  /*background-color: var(--md-primary-fg-color);*/
+  color: var(--md-primary-bg-color);
+  padding: 1.25rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Keeps inner text aligned with your 2-col grid below */
+.banner-inner {
+  max-width: 61rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.banner-badge {
+  background-color: var(--md-accent-fg-color);
+  color: var(--md-accent-bg-color);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+/* Container matching Zensical's main grid width */
+.landing-container {
+  max-width: 61rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Responsive 2-column grid */
+.two-col-grid {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+/* Prevent code blocks or wide elements from breaking grid columns */
+.grid-col {
+  min-width: 0;
+}
+
+/* Stack into 1 column on tablets and mobile devices */
+@media screen and (max-width: 768px) {
+  .two-col-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+/* Specific card background & border */
+.md-typeset .grid.cards > ul > li:has(.translator-card) {
+  /*background-color: rgba(164, 46, 43, 1);*/
+  border-color: rgba(164, 46, 43, 1);
+  /*var(--md-primary-fg-color);*/
+}
+
+.md-typeset .grid.cards > ul > li:has(.developer-card) {
+  /*background-color: rgba(164, 46, 43, 1);*/
+  border-color: #179287;
+  /*var(--md-primary-fg-color);*/
+}
+
+.md-typeset .grid.cards > ul > li:has(.whenever) {
+  /*background-color: rgba(164, 46, 43, 1);*/
+  border-color: var(--md-accent-fg-color);
+  /*var(--md-primary-fg-color);*/
+}
